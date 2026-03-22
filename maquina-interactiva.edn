@@ -1,0 +1,6 @@
+{:id :m-test
+ :productos {:papas {:precio 15 :cantidad 5 :reorden 1}
+             :refresco {:precio 20 :cantidad 3 :reorden 1}
+             :dulces {:precio 10 :cantidad 7 :reorden 2}}
+ :caja {1 10, 5 10, 10 5, 20 2}
+ :transacciones []}
